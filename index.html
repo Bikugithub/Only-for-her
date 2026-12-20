@@ -69,7 +69,7 @@
       height: 42px;
       border-radius: 50%;
       border: 1px solid rgba(230, 198, 119, 0.38);
-      background: rgba(10, 18, 38, 0.7);
+      background: rgba(10, 18, 38, 0.72);
       -webkit-backdrop-filter: blur(8px);
       backdrop-filter: blur(8px);
       color: var(--gold-bright);
@@ -113,7 +113,6 @@
       color: var(--gold);
       opacity: 0.88;
       margin-bottom: 10px;
-      text-transform: uppercase;
     }
 
     .intro-title {
@@ -132,7 +131,7 @@
       opacity: 0.86;
       margin-bottom: 38px;
       max-width: 300px;
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
     /* Static Suspended Envelope */
@@ -217,9 +216,9 @@
     #mainContent {
       position: relative;
       z-index: 5;
-      max-width: 520px;
+      max-width: 530px;
       margin: 0 auto;
-      padding: 54px 20px 64px;
+      padding: 54px 20px 68px;
       display: none;
       opacity: 0;
       transition: opacity 0.9s ease;
@@ -232,7 +231,7 @@
 
     .hero-header {
       text-align: center;
-      margin-bottom: 34px;
+      margin-bottom: 36px;
       opacity: 0;
       transform: translateY(18px);
       transition: opacity 0.8s ease, transform 0.8s ease;
@@ -270,8 +269,8 @@
       opacity: 0.9;
     }
 
-    /* Rabindranath Epigraph under Hero */
-    .hero-tagore {
+    /* Poetic Epigraph (Unattributed) */
+    .hero-verse {
       margin: 22px auto 0;
       padding: 14px 18px;
       max-width: 420px;
@@ -282,15 +281,6 @@
       line-height: 1.85;
       color: var(--gold-bright);
       font-style: italic;
-    }
-
-    .hero-tagore cite {
-      display: block;
-      margin-top: 5px;
-      font-size: 0.8rem;
-      font-style: normal;
-      color: var(--gold);
-      opacity: 0.85;
     }
 
     /* Timeline Section */
@@ -313,7 +303,7 @@
     .timeline {
       position: relative;
       padding-left: 26px;
-      margin-bottom: 42px;
+      margin-bottom: 44px;
     }
 
     .timeline::before {
@@ -383,11 +373,11 @@
 
     .memory-card p {
       font-size: 0.95rem;
-      line-height: 1.75;
+      line-height: 1.78;
       color: var(--text-soft);
     }
 
-    /* Special Love Letter Card */
+    /* Special Long Love Letter Card */
     .letter-wrapper {
       position: relative;
       opacity: 0;
@@ -417,10 +407,10 @@
     }
 
     .letter-card {
-      background: linear-gradient(180deg, rgba(249, 241, 224, 0.96) 0%, rgba(242, 229, 202, 0.94) 100%);
+      background: linear-gradient(180deg, rgba(249, 241, 224, 0.97) 0%, rgba(242, 229, 202, 0.95) 100%);
       color: #241b13;
       border-radius: 20px;
-      padding: 38px 24px 28px;
+      padding: 40px 24px 30px;
       border: 1.5px solid rgba(230, 198, 119, 0.8);
       box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45), 0 0 32px rgba(230, 198, 119, 0.18);
       position: relative;
@@ -437,18 +427,18 @@
 
     .letter-salutation {
       font-family: 'Noto Serif Bengali', serif;
-      font-size: 1.25rem;
+      font-size: 1.3rem;
       font-weight: 700;
       color: #6b4512;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .letter-body p {
       font-family: 'Noto Serif Bengali', serif;
       font-size: 1rem;
-      line-height: 1.92;
+      line-height: 1.98;
       color: #2b2118;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .letter-highlight {
@@ -456,42 +446,35 @@
       color: #5d360d;
     }
 
-    /* Rabindranath Quote Blocks Inside Letter */
-    .tagore-quote {
-      margin: 18px 0;
-      padding: 12px 16px;
+    /* Poetic Verses Woven Inside Letter */
+    .poetry-block {
+      margin: 18px 0 20px;
+      padding: 13px 16px;
       border-left: 3px solid #b88b32;
       background: rgba(184, 139, 50, 0.09);
       border-radius: 0 10px 10px 0;
       font-family: 'Noto Serif Bengali', serif;
       font-size: 0.98rem;
-      line-height: 1.85;
+      line-height: 1.88;
       color: #55330c;
       font-style: italic;
     }
 
-    .tagore-quote cite {
-      display: block;
-      margin-top: 4px;
-      text-align: right;
-      font-size: 0.8rem;
-      font-style: normal;
-      color: #7c521b;
-    }
-
     .letter-closing-verse {
-      margin-top: 18px;
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(184, 139, 50, 0.25);
       text-align: center;
       font-family: 'Noto Serif Bengali', serif;
-      font-size: 1.02rem;
+      font-size: 1.03rem;
       font-weight: 600;
       font-style: italic;
       color: #613a0e;
-      line-height: 1.8;
+      line-height: 1.85;
     }
 
     .letter-sign {
-      margin-top: 20px;
+      margin-top: 22px;
       padding-top: 14px;
       border-top: 1px dashed rgba(154, 114, 42, 0.4);
       text-align: right;
@@ -503,7 +486,7 @@
 
     .letter-sign strong {
       display: block;
-      font-size: 1.22rem;
+      font-size: 1.24rem;
       color: #3d2408;
     }
 
@@ -586,13 +569,12 @@
       <h1>শুভ বর্ষপূর্তি, শ্রেয়া</h1>
       <p>আমার রাজকন্যা, আমার বনলতা 💫</p>
 
-      <blockquote class="hero-tagore">
+      <blockquote class="hero-verse">
         “তুমি রবে নীরবে হৃদয়ে মম,<br>নিবিড় নিভৃত পূর্ণিমানিশীথিনী-সম।”
-        <cite>— রবীন্দ্রনাথ ঠাকুর</cite>
       </blockquote>
     </header>
 
-    <h2 class="section-label reveal-item">আমাদের হৃদয়ের সবচেয়ে প্রিয় ৪টি স্মৃতি 💫</h2>
+    <h2 class="section-label reveal-item">আমাদের সবচেয়ে প্রিয় ৪টি স্মৃতি 💫</h2>
 
     <div class="timeline">
       <article class="memory-card reveal-item">
@@ -628,39 +610,71 @@
       </article>
     </div>
 
-    <!-- Special Emotional Letter -->
+    <!-- Special Long Emotional Love Letter -->
     <section class="letter-wrapper reveal-item">
       <div class="letter-seal">💜</div>
       <div class="letter-card">
-        <div class="letter-salutation">প্রিয় শ্রেয়া,</div>
+        <div class="letter-salutation">আমার প্রিয় শ্রেয়া,</div>
         <div class="letter-body">
           <p>
-            আমি জানি, আমি তোমার সাথে অনেক ঝগড়া করি, অনেক সময় তোমাকে রাগিয়ে দিই। কিন্তু বিশ্বাস করো, প্রতিবার তোমার সাথে ঝগড়া করার পর আমার ভেতরটা ভীষণ শূন্য হয়ে যায়—আমি তোমাকে বড্ড বেশি মিস করি।
+            রাত বারোটা বেজে গেল। আজ আমাদের দিন। অথচ দেখো, এই বিশেষ মুহূর্তে আমরা দুজন একে অপরের থেকে কতটা দূরে। ঘরের নিস্তব্ধ অন্ধকারে ফোনের আলোর সামনে বসে যখন তোমার কথা ভাবছি, বুকটা কেমন যেন ভারী হয়ে আসছে। আজ যদি তুমি আমার সামনে থাকতে, তাহলে হয়তো একটা কথাও না বলে শুধু তোমাকে শক্ত করে জড়িয়ে ধরে চুপ করে বসে থাকতাম। তবু একটা কথা জানি—দূরত্ব তো শুধু কিলোমিটারের, আমার মনটা তো সেই কবেই তোমার কাছে রেখে এসেছি।
           </p>
+
+          <p>
+            জানো, আজকের দিনটার কথা ভাবলে এখনও আমার মনটা কেমন যেন অদ্ভুত ভালোলাগায় ভরে ওঠে। ঠিক আজকের দিনেই প্রথমবার তোমাকে দেখেছিলাম। তখন কি জানতাম, সেই মেয়েটাই একদিন আমার পুরো পৃথিবী হয়ে উঠবে? প্রিন্সেপ ঘাটের সেই প্রথম বিকেলটা, হোটেলের ঘরে একান্তে কাটানো সেই উষ্ণ আর নিরাপদ মুহূর্তগুলো, কিংবা বিয়েবাড়িতে যাওয়ার সেই প্রথম বাস যাত্রা—প্রতিটা স্মৃতি আমার কাছে এক একটা অমূল্য রত্নের মতো। তোমার সাথে পরিচিত হওয়ার আগে আমি নিজেও জানতাম না, কাউকে এতটা মন থেকে ভালোবাসা যায়। তুমি আমার সাধারণ, এলোমেলো জীবনটাকে একটু একটু করে এতটা সুন্দর করে তুলেছ যে, এখন তোমাকে ছাড়া একটা দিনও আমি কল্পনা করতে পারি না।
+          </p>
+
+          <p>
+            আমি জানি শ্রেয়া, আমি হয়তো সবসময় খুব ভালোভাবে নিজেকে প্রকাশ করতে পারি না। আমি তোমার সাথে প্রচুর ঝগড়া করি, কথায় কথায় অভিমান করি, অনেক সময় খুব অবুঝের মতো রাগও দেখিয়ে ফেলি। কিন্তু তুমি কি জানো, প্রতিবার তোমার সাথে ঝগড়া হওয়ার পর আমার ভেতরটার কী অবস্থা হয়? যখন আমাদের কথা বন্ধ থাকে, বা তুমি অভিমানে মুখ ফিরিয়ে নাও, তখন আমার চারপাশটা একদম শূন্য হয়ে যায়। আশেপাশে এত মানুষ থাকলেও নিজেকে বড্ড একা লাগে। বিশ্বাস করো, প্রতিবার তোমার সাথে ঝগড়া করার পর আমি তোমাকে পাগলের মতো মিস করি। মনে হয়, সব ইগো, সব রাগ ফেলে ছুটে গিয়ে তোমার হাতটা ধরি আর বলি—বাদ দাও না সব, তোমাকে ছাড়া আমার কিচ্ছু ভালো লাগে না।
+          </p>
+
+          <p>
+            আজ এই মধ্যরাতে আমি কোনো অজুহাত দেব না। আমার কোনো কথায়, আমার কোনো ব্যবহারে, আমার জেদ বা ছেলেমানুষিতে তোমাকে যতটুকু কষ্ট দিয়েছি, যতবার তোমার মন খারাপ করিয়েছি বা চোখে জল এনেছি—তার সবটুকুর জন্য আমি মন থেকে ক্ষমা চাইছি। প্লিজ, আমাকে ক্ষমা করে দিও। আমি তোমাকে কখনো আঘাত দিতে চাই না, তবু না বুঝে করে ফেলি। শুধু এটুকু বিশ্বাস রেখো, আমার সব রাগ আর অভিমানের পেছনেও শুধু তোমাকে হারানোর ভয় আর অফুরন্ত ভালোবাসাই লুকিয়ে থাকে।
+          </p>
+
           <p class="letter-highlight">
             আমি তোমাকে ভীষণ, ভীষণ ভালোবাসি—৩০০০ বার, চিরকাল, অনন্তকাল ধরে। ♾️
           </p>
 
-          <blockquote class="tagore-quote">
+          <blockquote class="poetry-block">
             “তোমারেই যেন ভালোবাসিয়াছি<br>
             শত রূপে শত বার,<br>
             জনমে জনমে, যুগে যুগে অনিবার।”
-            <cite>— রবীন্দ্রনাথ ঠাকুর</cite>
           </blockquote>
 
           <p>
-            আমার কোনো কথায় বা ব্যবহারে তোমাকে যতটুকু কষ্ট বা আঘাত দিয়েছি, তার সবটুকুর জন্য আমি মন থেকে ক্ষমা চাইছি। এই গোটা পৃথিবীতে তোমার মতো এত সুন্দর, এত মায়াবী আর পবিত্র একটা মন 💜 আমি আর কোথাও খুঁজে পাব না।
+            সত্যি বলছি, এই গোটা পৃথিবী ঘুরে দেখলেও, হাজার মানুষের ভিড়েও আমি তোমার মতো এত সুন্দর, এত মায়াবী আর পবিত্র একটা মন 💜 আর কোথাও খুঁজে পাব না। তুমি যেভাবে আমাকে বোঝো, আমার সব পাগলামি আর খামখেয়ালিপনা সহ্য করেও এতটা ভালোবাসা দিয়ে আমাকে আগলে রেখেছ, সেটা আমার জীবনের সবচেয়ে বড় প্রাপ্তি। সারাদিনের সমস্ত ক্লান্তি, চিন্তা, অস্থিরতা—সব নিমেষে উধাও হয়ে যায় শুধু তোমার একটা হাসি দেখলে বা তোমার কণ্ঠস্বর শুনলে।
           </p>
+
+          <blockquote class="poetry-block">
+            “সব পাখি ঘরে আসে—সব নদী—ফুরায় এ-জীবনের সব লেনদেন;<br>
+            থাকে শুধু অন্ধকার, মুখোমুখি বসিবার বনলতা সেন।”
+          </blockquote>
+
           <p>
-            তুমি আমার রাজকন্যা, তুমিই আমার বনলতা। আজকের এই বিশেষ দিনে অনেকটা দূরে থাকলেও আমার সমস্ত ভালোবাসা শুধু তোমার জন্যই। শুভ বর্ষপূর্তি, আমার প্রিয় মেয়ে। এভাবেই সারাজীবন আমার পাশে থেকো।
+            তুমি সত্যিই আমার সেই বনলতা, যার কাছে এলে আমি আমার সমস্ত শান্তি খুঁজে পাই। তুমি শুধু আমার ভালোবাসা নও, তুমি আমার সবচেয়ে কাছের বন্ধু, আমার আশ্রয়, আমার রাজকন্যা। আজকের এই তারাভরা রাতের আকাশের নিচে দাঁড়িয়ে আমার ঠিক এটাই বলতে ইচ্ছে করছে—
+          </p>
+
+          <blockquote class="poetry-block">
+            “মোর প্রিয়া হবে এসো রাণী,<br>
+            দেব খোঁপায় তারার ফুল।”
+          </blockquote>
+
+          <p>
+            আমাদের সামনে এখনও অনেক পথ চলা বাকি। জানি, আগামী দিনেও হয়তো ছোটখাটো ঝগড়া হবে, খুনসুটি হবে, আবার মান ভাঙানোর পালা চলবে। কিন্তু আজ তোমাকে মন থেকে কথা দিচ্ছি—পরিস্থিতি যেমনই হোক, যত ঝড়ই আসুক, আমি কখনো তোমার হাত ছাড়ব না। আমি প্রতিদিন একটু একটু করে আরও ভালো মানুষ হতে চাই, শুধু তোমার জন্য; তোমাকে আরও গভীরভাবে বুঝতে চাই, আর সারাজীবন তোমার মুখে হাসি ফোটাতে চাই।
+          </p>
+
+          <p>
+            আজ অনেকটা দূরে আছি ঠিকই, কিন্তু চোখ বন্ধ করলেই অনুভব করতে পারছি তুমি আমার পাশেই আছো। খুব তাড়াতাড়ি আবার দেখা হবে, আবার পাশাপাশি বসব, আবার নতুন স্মৃতি তৈরি করব। শুভ বর্ষপূর্তি, আমার প্রিয় মেয়ে। ভালো থেকো, নিজের খেয়াল রেখো, আর এভাবেই সারাজীবন আমার হাতটা ধরে আমার পাশে থেকো।
           </p>
 
           <div class="letter-closing-verse">
             “আমার পরান যাহা চায়,<br>তুমি তাই, তুমি তাই গো।”
           </div>
         </div>
+
         <div class="letter-sign">
-          চিরকাল তোমারই,
+          চিরকাল শুধু তোমারই,
           <strong>বিক্রম</strong>
         </div>
       </div>
@@ -721,7 +735,7 @@
         if (!init() || isMuted) return;
         const now = ctx.currentTime;
 
-        // 1. Subtle paper rustle (short filtered noise)
+        // 1. Subtle paper rustle
         try {
           const bufferSize = Math.floor(ctx.sampleRate * 0.24);
           const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
@@ -827,7 +841,7 @@
         osc.stop(now + 0.62);
       }
 
-      // Soft tap tone for replay
+      // Soft tap tone
       function playSoftChime() {
         if (!ctx || !isUnlocked || isMuted) return;
         const now = ctx.currentTime;
